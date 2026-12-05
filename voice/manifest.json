@@ -1,0 +1,47 @@
+[
+  {
+    "name": "ort-mjs",
+    "bytes": 9962,
+    "sha256": "ff2db97bee66459073b9ccd99d312bb7406ecbb4e514f4258074fb8cc16fb15b"
+  },
+  {
+    "name": "ort-wasm",
+    "bytes": 2957285,
+    "sha256": "47440896c7f3a72e4d7e83fcb11e27dafbe4336f12b710c4160c5dbbe6bd59c1"
+  },
+  {
+    "name": "predictor",
+    "bytes": 2977431,
+    "sha256": "a3b5a8351a8ccd5eeffff65e5b4870bab6cee996010fa5f66a8635c16dd16a2f"
+  },
+  {
+    "name": "acoustic",
+    "bytes": 21490332,
+    "sha256": "b65c340ae63f1d1bdc5f61c8dc4b11cea9adee8253250861af1b2d94cb7897af"
+  },
+  {
+    "name": "vocoder",
+    "bytes": 27158222,
+    "sha256": "da305825ffbdc47215d6d9054d7792fba5c2a954f7f91fa750edf7746f7817b5"
+  },
+  {
+    "name": "bert",
+    "bytes": 20368789,
+    "sha256": "ca873a29ee21b8b0f204bdb1d4ae9e10ff5910b522dd790b21311484fda03110"
+  },
+  {
+    "name": "stress-json",
+    "bytes": 1242782,
+    "sha256": "53cf8d42aad83220e7207b0cce60091af9fc7a2e11f60b17eea459d198921e18"
+  },
+  {
+    "name": "stress-bin",
+    "bytes": 2099765,
+    "sha256": "3e90abe1d5ea0d32a03dff266dc251d7666e2a49837a6ff9ca7567cec9b7ec66"
+  },
+  {
+    "name": "tts-meta",
+    "bytes": 1492,
+    "sha256": "a7d9c64c60f05909f68416503674b2156cde8b2ace3c2ec7b0f55d66ed368330"
+  }
+]
